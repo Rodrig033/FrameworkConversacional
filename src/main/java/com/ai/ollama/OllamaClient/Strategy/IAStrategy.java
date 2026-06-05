@@ -22,9 +22,9 @@
 // - Arquitectura Plug and Play
 // =====================================
 
-package com.ai.ollama.OllamaClient.Strategy;
+package main.java.com.ai.ollama.OllamaClient.Strategy;
 
-import com.ai.ollama.OllamaClient.Template.PromptConfig;
+import main.java.com.ai.ollama.OllamaClient.Template.PromptConfig;
 
 public interface IAStrategy {
 

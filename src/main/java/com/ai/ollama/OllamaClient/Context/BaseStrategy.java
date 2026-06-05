@@ -15,7 +15,7 @@
 // - Phi3Strategy
 // =====================================
 
-package com.ai.ollama.OllamaClient.Context;
+package main.java.com.ai.ollama.OllamaClient.Context;
 
 public abstract class BaseStrategy {
 

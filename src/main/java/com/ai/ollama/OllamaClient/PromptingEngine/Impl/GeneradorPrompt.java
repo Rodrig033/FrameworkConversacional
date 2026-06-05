@@ -13,10 +13,10 @@
 // dinámicos e inteligentes.
 // =====================================
 
-package com.ai.ollama.OllamaClient.PromptingEngine.Impl;
+package main.java.com.ai.ollama.OllamaClient.PromptingEngine.Impl;
 
-import com.ai.ollama.OllamaClient.IntentRouting.IntentRouter;
-import com.ai.ollama.OllamaClient.Template.PromptConfig;
+import main.java.com.ai.ollama.OllamaClient.IntentRouting.IntentRouter;
+import main.java.com.ai.ollama.OllamaClient.Template.PromptConfig;
 
 public class GeneradorPrompt {
 

@@ -21,7 +21,7 @@
 //
 // =====================================
 
-package com.ai.ollama.OllamaClient.Template;
+package main.java.com.ai.ollama.OllamaClient.Template;
 
 public class PromptConfig {
 

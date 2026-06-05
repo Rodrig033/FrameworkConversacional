@@ -1,8 +1,8 @@
-package com.ai.ollama.OllamaClient.Context;
+package main.java.com.ai.ollama.OllamaClient.Context;
 
-import com.ai.ollama.OllamaClient.OllamaClient;
-import com.ai.ollama.OllamaClient.Strategy.IAStrategy;
-import com.ai.ollama.OllamaClient.Template.PromptConfig;
+import main.java.com.ai.ollama.OllamaClient.OllamaClient;
+import main.java.com.ai.ollama.OllamaClient.Strategy.IAStrategy;
+import main.java.com.ai.ollama.OllamaClient.Template.PromptConfig;
 
 // ==========================================
 // STRATEGY DINÁMICA DE MODELOS IA

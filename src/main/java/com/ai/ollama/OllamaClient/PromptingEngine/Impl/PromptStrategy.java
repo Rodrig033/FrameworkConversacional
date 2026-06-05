@@ -16,9 +16,9 @@
 // la estructura del prompt.
 // =====================================
 
-package com.ai.ollama.OllamaClient.PromptingEngine.Impl;
+package main.java.com.ai.ollama.OllamaClient.PromptingEngine.Impl;
 
-import com.ai.ollama.OllamaClient.Template.PromptBuilder;
+import main.java.com.ai.ollama.OllamaClient.Template.PromptBuilder;
 
 public interface PromptStrategy {
 

@@ -15,7 +15,7 @@
 // Esto mejora reutilización y legibilidad.
 // =====================================
 
-package com.ai.ollama.OllamaClient.Template;
+package main.java.com.ai.ollama.OllamaClient.Template;
 
 import java.util.ArrayList;
 import java.util.List;

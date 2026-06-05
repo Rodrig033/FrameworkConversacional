@@ -1,45 +1,45 @@
-package com.ai.ollama.OllamaClient.main;
+package main.java.com.ai.ollama.OllamaClient.main;
 
 // =====================================
 // IMPORTACIÓN DE CONTEXTO
 // =====================================
 
-import com.ai.ollama.OllamaClient.Context.AgenteConversacional;
-import com.ai.ollama.OllamaClient.Context.ModeloStrategy;
+import main.java.com.ai.ollama.OllamaClient.Context.AgenteConversacional;
+import main.java.com.ai.ollama.OllamaClient.Context.ModeloStrategy;
 
 // =====================================
 // IMPORTACIÓN DE EVALUACIÓN
 // =====================================
 
-import com.ai.ollama.OllamaClient.Evaluation.BenchmarkPipeline;
-import com.ai.ollama.OllamaClient.Evaluation.EvaluationResult;
+import main.java.com.ai.ollama.OllamaClient.Evaluation.BenchmarkPipeline;
+import main.java.com.ai.ollama.OllamaClient.Evaluation.EvaluationResult;
 
 // =====================================
 // IMPORTACIÓN DE OLLAMA CLIENT
 // =====================================
 
-import com.ai.ollama.OllamaClient.OllamaClient;
+import main.java.com.ai.ollama.OllamaClient.OllamaClient;
 
 // =====================================
 // IMPORTACIÓN DE PROMPT ENGINEERING
 // =====================================
 
-import com.ai.ollama.OllamaClient.PromptingEngine.Impl.GeneradorPrompt;
-import com.ai.ollama.OllamaClient.PromptingEngine.Impl.PromptStrategy;
-import com.ai.ollama.OllamaClient.PromptingEngine.Impl.PromptStrategyRouter;
+import main.java.com.ai.ollama.OllamaClient.PromptingEngine.Impl.GeneradorPrompt;
+import main.java.com.ai.ollama.OllamaClient.PromptingEngine.Impl.PromptStrategy;
+import main.java.com.ai.ollama.OllamaClient.PromptingEngine.Impl.PromptStrategyRouter;
 
 // =====================================
 // IMPORTACIÓN DE ABSTRACCIONES
 // =====================================
 
-import com.ai.ollama.OllamaClient.Strategy.IAStrategy;
+import main.java.com.ai.ollama.OllamaClient.Strategy.IAStrategy;
 
 // =====================================
 // IMPORTACIÓN DE TEMPLATES
 // =====================================
 
-import com.ai.ollama.OllamaClient.Template.PromptBuilder;
-import com.ai.ollama.OllamaClient.Template.PromptConfig;
+import main.java.com.ai.ollama.OllamaClient.Template.PromptBuilder;
+import main.java.com.ai.ollama.OllamaClient.Template.PromptConfig;
 
 // =====================================
 // LIBRERÍAS

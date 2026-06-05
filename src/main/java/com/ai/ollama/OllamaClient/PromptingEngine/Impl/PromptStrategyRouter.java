@@ -1,4 +1,4 @@
-package com.ai.ollama.OllamaClient.PromptingEngine.Impl;
+package main.java.com.ai.ollama.OllamaClient.PromptingEngine.Impl;
 
 // ======================================================
 // ROUTER AUTOMÁTICO DE PROMPT STRATEGIES

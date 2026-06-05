@@ -12,7 +12,7 @@
 // al modelo de IA.
 // =====================================
 
-package com.ai.ollama.OllamaClient.IntentRouting;
+package main.java.com.ai.ollama.OllamaClient.IntentRouting;
 
 public class IntentRouter {
 

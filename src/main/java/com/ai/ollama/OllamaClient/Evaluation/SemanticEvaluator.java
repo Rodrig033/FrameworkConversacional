@@ -18,7 +18,7 @@
 //
 // =====================================
 
-package com.ai.ollama.OllamaClient.Evaluation;
+package main.java.com.ai.ollama.OllamaClient.Evaluation;
 
 import java.util.HashSet;
 import java.util.Set;

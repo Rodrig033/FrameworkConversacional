@@ -14,7 +14,7 @@
 // entre la aplicación y los LLMs locales.
 // =====================================
 
-package com.ai.ollama.OllamaClient;
+package main.java.com.ai.ollama.OllamaClient;
 
 import java.net.URI;
 import java.net.http.HttpClient;

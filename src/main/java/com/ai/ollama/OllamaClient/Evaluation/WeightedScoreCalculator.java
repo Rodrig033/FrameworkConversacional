@@ -13,7 +13,7 @@
 //
 // =====================================
 
-package com.ai.ollama.OllamaClient.Evaluation;
+package main.java.com.ai.ollama.OllamaClient.Evaluation;
 
 public class WeightedScoreCalculator {
 
